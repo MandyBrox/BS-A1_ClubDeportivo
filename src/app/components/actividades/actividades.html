@@ -1,0 +1,25 @@
+<section id="actividades" class="bg-dark text-white py-5">
+
+  <div class="container">
+
+    <h2 class="text-center mb-4">NUESTRAS ACTIVIDADES</h2>
+
+    <div class="row g-4 justify-content-center">
+
+      @for (actividad of actividades; track actividad.nombre) {
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+
+          <app-actividad
+            [nombre]="actividad.nombre"
+            [descripcion]="actividad.descripcion"
+            [imagen]="actividad.imagen">
+          </app-actividad>
+
+        </div>
+      }
+
+    </div>
+
+  </div>
+
+</section>
