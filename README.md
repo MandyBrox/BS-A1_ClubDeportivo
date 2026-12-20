@@ -1,59 +1,100 @@
-# ClubDeportivo
+# El Ateniense – Centro Deportivo Multifunción
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+## 1. Descripción del proyecto
 
-## Development server
+El Ateniense es una página web desarrollada como proyecto para Diseño de interfaces web utilizando Angular y Bootstrap. Representa un centro deportivo multifunción que ofrece diferentes actividades deportivas y dirigidas para sus usuarios.
 
-To start a local development server, run:
+La web está diseñada como una página única (*Single Page*), con diferentes secciones a las que se puede acceder mediante el menú de navegación.
+
+El objetivo es presentar el centro, mostrar las actividades disponibles, consultar los horarios, conocer al equipo de monitores y facilitar los datos de contacto.
+
+## 2. Tecnologías utilizadas
+
+- **Angular:** framework utilizado para desarrollar la aplicación.
+- **TypeScript:** lenguaje utilizado para la lógica de los componentes.
+- **HTML5:** estructura y contenido de la página.
+- **CSS3:** estilos y personalización visual.
+- **Bootstrap 5:** diseño adaptable (*responsive*), distribución de elementos y componentes de navegación.
+
+## 3. Instalación y ejecución
+
+### Requisitos previos
+
+- Node.js.
+- npm (Node Package Manager).
+- Angular CLI.
+
+### Instalación
+
+Clonar o descargar el repositorio y acceder a la carpeta del proyecto:
+
+```bash
+cd club-deportivo
+```
+
+Instalar las dependencias necesarias:
+
+```bash
+npm install
+```
+
+### Ejecución
+
+Iniciar el servidor de desarrollo de Angular:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abrir el navegador y acceder a:
 
-## Code scaffolding
+http://localhost:4200/
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+La aplicación se actualizará automáticamente cuando se realicen cambios en los archivos del proyecto.
 
-```bash
-ng generate component component-name
-```
+## 4. Estructura de componentes
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+La aplicación está organizada mediante componentes independientes para facilitar la reutilización del código y la separación de responsabilidades.
 
-```bash
-ng generate --help
-```
+### Componentes principales
 
-## Building
+- **App:** componente raíz que organiza y contiene los diferentes componentes de la aplicación.
+- **Navbar:** menú de navegación principal. Incluye enlaces a las distintas secciones y un desplegable con las actividades deportivas.
+- **Hero:** sección inicial de presentación del centro deportivo, con el nombre, una breve identificación del centro y un botón de acceso al contacto.
+- **Actividades:** muestra el listado de actividades disponibles mediante la generación dinámica de tarjetas.
+- **Horarios:** presenta la planificación semanal de las actividades del centro.
+- **Equipo:** muestra el equipo de monitores del centro.
+- **Footer:** pie de página con los datos de contacto, horario de apertura y redes sociales.
+- **Copyright:** pequeña sección al final para incluir una línea de copyright.
 
-To build the project run:
+### Componentes secundarios
 
-```bash
-ng build
-```
+- **Actividad:** representa cada tarjeta individual de una actividad deportiva.
+- **Monitor:** representa cada tarjeta individual de un monitor.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Los componentes Actividades y Equipo utilizan los componentes secundarios Actividad y Monitor, respectivamente, para mostrar sus elementos.
 
-## Running unit tests
+### Organización y comunicación
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Se utilizan las herramientas propias de Angular para organizar y mostrar la información:
 
-```bash
-ng test
-```
+- `@for`: permite recorrer los arrays de actividades y monitores y generar sus correspondientes tarjetas.
+- `@if`: permite mostrar contenido de forma condicional. Se ha utilizado en el componente de horarios para controlar la visualización de las actividades.
+- `@Input()`: permite enviar información desde los componentes principales a los componentes secundarios, como el nombre, la especialidad y la imagen.
+- Los componentes mantienen separadas la estructura HTML, los estilos CSS y la lógica TypeScript.
 
-## Running end-to-end tests
+## 5. Recursos y autoría
 
-For end-to-end (e2e) testing, run:
+El proyecto se ha desarrollado como ejercicio académico.
 
-```bash
-ng e2e
-```
+Se ha utilizado ChatGPT como herramienta de apoyo durante el desarrollo, especialmente para:
+- Orientación en la creación y organización de componentes Angular.
+- Propuestas y revisión de fragmentos de HTML y CSS.
+- Ayuda en la personalización visual y adaptación responsive.
+- Resolución de errores y explicación del funcionamiento del código.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Los fragmentos de código generados con asistencia de IA han sido revisados, adaptados e integrados en el proyecto. Su funcionamiento y estructura han sido trabajados durante el desarrollo.
 
-## Additional Resources
+También se ha utilizado la documentación oficial de Angular como referencia para la instalación y ejecución del proyecto.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
