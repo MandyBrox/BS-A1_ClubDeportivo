@@ -29,7 +29,7 @@ El objetivo es presentar el centro, mostrar las actividades disponibles, consult
 Clonar o descargar el repositorio y acceder a la carpeta del proyecto:
 
 ```bash
-cd club-deportivo
+cd BS-A1_ClubDeportivo
 ```
 
 Instalar las dependencias necesarias:
