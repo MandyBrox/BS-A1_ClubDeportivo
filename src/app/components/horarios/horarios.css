@@ -1,0 +1,26 @@
+table {
+  vertical-align: middle;
+}
+
+th {
+  white-space: nowrap;
+  background-color: #263958 !important;
+  color: white !important;
+  border-color: black !important;
+}
+
+td {
+  min-width: 110px;
+  height: 55px;
+  font-weight: 500;
+  color: #1B2A4A !important;
+  border-color: black !important;
+}
+
+td:empty {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+table {
+  --bs-table-border-color: black;
+}

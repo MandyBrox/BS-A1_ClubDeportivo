@@ -1,0 +1,60 @@
+
+<section id="horarios" class="py-5 text-white">
+
+  <div class="container">
+
+    <h2 class="text-center mb-4">NUESTROS HORARIOS</h2>
+
+    <div class="table-responsive">
+
+      <table class="table table-bordered table-dark text-center">
+
+        <thead>
+            <tr>
+                <th>Hora</th>
+
+                @for (dia of dias; track dia) {
+                    <th>{{ dia }}</th>
+                }
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @for (hora of horas; track hora) {
+                <tr>
+                <th>{{ hora }}</th>
+
+                @for (dia of dias; track dia) {
+
+                    @if (esInicioActividad(dia, +hora.split(':')[0]); as actividad) {
+
+                        <td
+                        [attr.rowspan]="actividad.duracion"
+                        [style.background-color]="obtenerColor(actividad.nombre)">
+
+                        {{ actividad.nombre }}
+
+                        </td>
+
+                    } @else if (!obtenerActividad(dia, +hora.split(':')[0])) {
+
+                        <td></td>
+
+                    }
+
+                }
+
+                </tr>
+            }
+
+        </tbody>
+
+
+      </table>
+
+    </div>
+
+  </div>
+
+</section>
