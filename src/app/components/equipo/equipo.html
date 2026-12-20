@@ -1,0 +1,25 @@
+<section id="monitores" class="bg-dark text-white py-5">
+
+  <div class="container">
+
+    <h2 class="text-center mb-4">NUESTRO EQUIPO</h2>
+
+    <div class="row g-2 justify-content-center">
+
+      @for (monitor of monitores; track monitor.nombre) {
+        <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+
+          <app-monitor
+            [nombre]="monitor.nombre"
+            [especialidad]="monitor.especialidad"
+            [imagen]="monitor.imagen">
+          </app-monitor>
+
+        </div>
+      }
+
+    </div>
+
+  </div>
+
+</section>
